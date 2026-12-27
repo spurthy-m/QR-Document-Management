@@ -1,0 +1,244 @@
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #f4f6fb;
+}
+
+/* Main Container */
+
+.app-container {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+header h1 {
+  color: #243b64;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+header p {
+  color: #64748b;
+  font-size: 17px;
+}
+
+/* Upload Card */
+
+.upload-card {
+  background: white;
+  max-width: 500px;
+  margin: 35px auto;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+.upload-card h2 {
+  color: #243b64;
+  text-align: center;
+}
+
+.card-description {
+  text-align: center;
+  color: #64748b;
+}
+
+/* Form */
+
+form {
+  margin-top: 25px;
+}
+
+label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #334155;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+  background: white;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid #93c5fd;
+  border-color: #2563eb;
+}
+
+.file-name {
+  color: #16a34a;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+/* Submit Button */
+
+form button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 13px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+form button:hover {
+  background: #1d4ed8;
+}
+
+/* Documents Section */
+
+.documents-section {
+  max-width: 650px;
+  margin: 40px auto;
+  text-align: left;
+}
+
+.documents-section h2 {
+  color: #243b64;
+  margin-bottom: 20px;
+}
+
+.documents-section > p {
+  color: #64748b;
+}
+
+/* Document Cards */
+
+.document-item {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.document-item h3 {
+  color: #243b64;
+  margin-top: 0;
+}
+
+.document-item p {
+  color: #64748b;
+  overflow-wrap: anywhere;
+}
+
+/* QR Code */
+
+.qr-container {
+  margin: 20px 0;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.qr-container h4 {
+  color: #243b64;
+  margin-bottom: 15px;
+}
+
+.qr-container svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Document Action Buttons */
+
+.document-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.document-actions button,
+.download-button {
+  width: auto;
+  margin-top: 10px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 7px;
+  color: white;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+/* Preview */
+
+.document-actions button:first-child {
+  background: #2563eb;
+}
+
+.document-actions button:first-child:hover {
+  background: #1d4ed8;
+}
+
+/* Download */
+
+.download-button {
+  background: #16a34a;
+}
+
+.download-button:hover {
+  background: #15803d;
+}
+
+/* Delete */
+
+.document-actions .delete-button {
+  background: #dc2626;
+}
+
+.document-actions .delete-button:hover {
+  background: #b91c1c;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+  .app-container {
+    padding: 30px 15px;
+  }
+
+  header h1 {
+    font-size: 28px;
+  }
+
+  .upload-card {
+    padding: 22px;
+  }
+
+  .documents-section {
+    width: 100%;
+  }
+
+  .document-actions {
+    gap: 8px;
+  }
+}
